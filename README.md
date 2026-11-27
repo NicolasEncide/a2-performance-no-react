@@ -69,6 +69,4 @@ Acesse `http://localhost:5173`.
 5. Para validar o **Code Splitting** (`React.lazy` + `Suspense`), execute `npm run build` dentro de `socialconnect-front` e observe os chunks separados de `BeneficiarioList` e `BeneficiarioForm`.
 
 ### Documentação A2
-- Relatório técnico resumido: [docs/relatorio.md](docs/relatorio.md)
-- Slides da apresentação: [docs/slides.pdf](docs/slides.pdf) (versão editável em [docs/slides.pptx](docs/slides.pptx))
-- Registro de uso de IA: [AI_USAGE.md](AI_USAGE.md)
+- Slides da apresentação:  [docs/slides.pptx](docs/slides.pptx)
