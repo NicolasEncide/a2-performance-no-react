@@ -45,3 +45,30 @@ Ou certifique-se de que o seu serviço local do PostgreSQL está rodando com uma
 
 A documentação Swagger estará disponível em:
 `http://localhost:8080/swagger-ui.html`
+
+---
+
+## Front-end e Mini-Laboratório A2 — Grupo 5 (Performance no React)
+
+### Pré-requisitos
+- Node.js 20+ e npm
+
+### Como Executar o Front-end (`socialconnect-front`)
+```bash
+cd socialconnect-front
+npm install
+npm run dev
+```
+Acesse `http://localhost:5173`.
+
+### Como Testar o Comparativo de Performance
+1. Na tela de listagem, ative o switch **Modo Demo (1.200 registros)** (funciona mesmo sem o back-end rodando).
+2. Observe o indicador **Profiler** no topo direito (ativo em `npm run dev`) e abra também o **React DevTools Profiler** no navegador.
+3. Com **Otimizações (memo / useMemo / useCallback)** ativado, clique em **Re-render Pai** e note o baixo tempo de renderização.
+4. Desative o switch de **Otimizações** e clique novamente em **Re-render Pai** para comparar o impacto de re-renderizar 1.200 linhas sem memoização.
+5. Para validar o **Code Splitting** (`React.lazy` + `Suspense`), execute `npm run build` dentro de `socialconnect-front` e observe os chunks separados de `BeneficiarioList` e `BeneficiarioForm`.
+
+### Documentação A2
+- Relatório técnico resumido: [docs/relatorio.md](docs/relatorio.md)
+- Slides da apresentação: [docs/slides.pdf](docs/slides.pdf) (versão editável em [docs/slides.pptx](docs/slides.pptx))
+- Registro de uso de IA: [AI_USAGE.md](AI_USAGE.md)
